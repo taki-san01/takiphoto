@@ -1,4 +1,4 @@
-# たきふぉと — Photography Landing Page
+# たきふぉと — Photography Landing Page.
 
 フォトグラファー・タキグチマサシの公式ランディングページです。
 
